@@ -1,0 +1,13 @@
+# 빌드 컨텍스트에서 제외 (Dockerfile은 zipnavi/·fixtures/·requirements.txt만 COPY하지만,
+# zipnavi/ 안의 캐시·테스트 잔여물이 이미지 레이어에 섞이지 않도록 명시 배제)
+**/__pycache__
+**/*.pyc
+**/*.pyo
+.pytest_cache
+tests
+README.md
+Dockerfile
+fly.toml
+.dockerignore
+.git
+.gitignore

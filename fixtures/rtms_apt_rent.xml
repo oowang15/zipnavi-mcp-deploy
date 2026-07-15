@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 가상 데이터: RTMS 아파트 전월세(AptRent) 응답 스키마만 모사 -->
+<response>
+  <header>
+    <resultCode>000</resultCode>
+    <resultMsg>OK</resultMsg>
+  </header>
+  <body>
+    <items>
+      <item>
+        <aptNm>행복타워</aptNm>
+        <deposit>50,000</deposit>
+        <monthlyRent>0</monthlyRent>
+        <dealYear>2026</dealYear>
+        <dealMonth>6</dealMonth>
+        <dealDay>10</dealDay>
+        <excluUseAr>84.98</excluUseAr>
+        <floor>10</floor>
+        <umdNm>역삼동</umdNm>
+        <jibun>736-1</jibun>
+        <contractType>신규</contractType>
+        <contractTerm>26.07~28.07</contractTerm>
+      </item>
+      <item>
+        <aptNm>행복타워</aptNm>
+        <deposit>5,000</deposit>
+        <monthlyRent>120</monthlyRent>
+        <dealYear>2026</dealYear>
+        <dealMonth>5</dealMonth>
+        <dealDay>21</dealDay>
+        <excluUseAr>59.95</excluUseAr>
+        <floor>4</floor>
+        <umdNm>역삼동</umdNm>
+        <jibun>736-1</jibun>
+        <contractType>갱신</contractType>
+        <contractTerm>26.06~28.06</contractTerm>
+      </item>
+    </items>
+    <numOfRows>1000</numOfRows>
+    <pageNo>1</pageNo>
+    <totalCount>2</totalCount>
+  </body>
+</response>

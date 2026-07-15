@@ -1,0 +1,39 @@
+# zipnavi MCP 서버 — Fly.io 배포 설정
+# 배포 순서(요약 — 상세: docs/deploy-and-playmcp-submission.md):
+#   1) flyctl 설치 →  fly auth login
+#   2) fly apps create <전역-유일-이름>          (아래 app= 값과 일치)
+#   3) fly deploy                                (이 파일 + Dockerfile 사용, 최초엔 mock으로 뜸)
+#   4) fly secrets set DATA_GO_KR_KEY=... KAKAO_REST_KEY=... ZIPNAVI_MODE=live
+#      → 머신 자동 재시작하며 live 전환.  ⚠️ 심사요청 前 반드시 live (mock 심사 = 기만·금지)
+#   ─ 키는 secrets로만 주입(이 파일·이미지에 하드코딩·커밋 금지)
+#
+# ⚠️ app 이름은 Fly 전역에서 유일해야 함 — 'zipnavi-mcp'가 선점됐으면 바꿀 것.
+app = "zipnavi-mcp"
+primary_region = "nrt"   # 도쿄 — 한국 최근접 Fly 리전(서울 리전 없음), 심사자 지연 최소화
+
+[build]
+  # 같은 디렉터리의 Dockerfile 사용 (별도 지정 불필요)
+
+[http_service]
+  internal_port = 8080          # Dockerfile ZIPNAVI_PORT=8080 과 일치
+  force_https = true            # PlayMCP: Remote HTTPS 전용
+  auto_stop_machines = false    # 콜드스타트 0 — PlayMCP p99 3s 충족 위해 상시 가동
+  auto_start_machines = false
+  min_machines_running = 1      # 항상 1대 유지 (월 과금의 근거)
+
+  [http_service.concurrency]
+    type = "requests"
+    soft_limit = 200
+    hard_limit = 250
+
+  # 헬스체크: GET /health → {"status":"ok",...} (server.py:105)
+  [[http_service.checks]]
+    interval = "15s"
+    timeout = "2s"
+    grace_period = "5s"
+    method = "GET"
+    path = "/health"
+
+[[vm]]
+  size = "shared-cpu-1x"        # 최소 사양, 상시 1대 ≈ $1.94/월
+  memory = "256mb"             # OOM 발생 시 "512mb"로 상향(≈ +$1.25/월)

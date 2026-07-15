@@ -1,0 +1,45 @@
+{
+  "_fixture_note": "가상 데이터 — 건축물대장 표제부(getBrTitleInfo, _type=json) 응답 스키마만 모사",
+  "response": {
+    "header": {
+      "resultCode": "00",
+      "resultMsg": "NORMAL SERVICE."
+    },
+    "body": {
+      "items": {
+        "item": [
+          {
+            "platPlc": "서울특별시 강남구 역삼동 736-1",
+            "newPlatPlc": "서울특별시 강남구 테헤란로 100",
+            "bldNm": "행복타워",
+            "dongNm": "",
+            "mainPurpsCdNm": "공동주택",
+            "etcPurps": "아파트",
+            "strctCdNm": "철근콘크리트구조",
+            "grndFlrCnt": 15,
+            "ugrndFlrCnt": 2,
+            "totArea": 15840.55,
+            "archArea": 1204.32,
+            "bcRat": 45.02,
+            "vlRat": 249.87,
+            "hhldCnt": 120,
+            "fmlyCnt": 0,
+            "hoCnt": 0,
+            "useAprDay": "20040820",
+            "rideUseElvtCnt": 2,
+            "emgenUseElvtCnt": 1,
+            "indrAutoUtcnt": 130,
+            "oudrAutoUtcnt": 20,
+            "indrMechUtcnt": 0,
+            "oudrMechUtcnt": 0,
+            "rserthqkDsgnApplyYn": "1",
+            "rserthqkAblty": "Ⅶ-0.196g"
+          }
+        ]
+      },
+      "numOfRows": 30,
+      "pageNo": 1,
+      "totalCount": 1
+    }
+  }
+}

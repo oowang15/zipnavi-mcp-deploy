@@ -1,0 +1,35 @@
+{
+  "_fixture_note": "가상 데이터 — juso.go.kr addrLinkApi 응답 스키마만 모사",
+  "results": {
+    "common": {
+      "totalCount": "1",
+      "currentPage": "1",
+      "countPerPage": "5",
+      "errorCode": "0",
+      "errorMessage": "정상"
+    },
+    "juso": [
+      {
+        "roadAddr": "서울특별시 강남구 테헤란로 100 (역삼동, 행복타워)",
+        "roadAddrPart1": "서울특별시 강남구 테헤란로 100",
+        "jibunAddr": "서울특별시 강남구 역삼동 736-1 행복타워",
+        "zipNo": "06134",
+        "admCd": "1168010100",
+        "rnMgtSn": "116803122001",
+        "bdKdcd": "1",
+        "siNm": "서울특별시",
+        "sggNm": "강남구",
+        "emdNm": "역삼동",
+        "liNm": "",
+        "rn": "테헤란로",
+        "udrtYn": "0",
+        "buldMnnm": "100",
+        "buldSlno": "0",
+        "mtYn": "0",
+        "lnbrMnnm": "736",
+        "lnbrSlno": "1",
+        "bdNm": "행복타워"
+      }
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "_fixture_note": "가상 데이터 — 카카오 로컬 API 응답 스키마만 모사 (실응답 채록 아님, 약관 준수)",
+  "meta": {
+    "total_count": 1,
+    "pageable_count": 1,
+    "is_end": true
+  },
+  "documents": [
+    {
+      "address_name": "서울 강남구 역삼동 736-1",
+      "address_type": "REGION_ADDR",
+      "x": "127.0400000000000",
+      "y": "37.5000000000000",
+      "address": {
+        "address_name": "서울 강남구 역삼동 736-1",
+        "region_1depth_name": "서울",
+        "region_2depth_name": "강남구",
+        "region_3depth_name": "역삼동",
+        "region_3depth_h_name": "역삼1동",
+        "h_code": "1168064000",
+        "b_code": "1168010100",
+        "mountain_yn": "N",
+        "main_address_no": "736",
+        "sub_address_no": "1",
+        "x": "127.0400000000000",
+        "y": "37.5000000000000"
+      },
+      "road_address": {
+        "address_name": "서울 강남구 테헤란로 100",
+        "region_1depth_name": "서울",
+        "region_2depth_name": "강남구",
+        "region_3depth_name": "역삼동",
+        "road_name": "테헤란로",
+        "underground_yn": "N",
+        "main_building_no": "100",
+        "sub_building_no": "",
+        "building_name": "행복타워",
+        "zone_no": "06134",
+        "x": "127.0400000000000",
+        "y": "37.5000000000000"
+      }
+    }
+  ]
+}

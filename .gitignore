@@ -1,0 +1,14 @@
+# 비밀 — 키는 env로만, 파일·코드 저장 금지
+.env
+*.token
+*.key
+secrets*
+
+# 파이썬
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+
+# 임시
+_tmp/
